@@ -8,7 +8,7 @@
 - 应用名：**Ncnew Music**　包名：`com.liuguang.music`
 - 当前版本：**v1.0.6（versionCode 7）**
 - 最低系统：Android 8.0（API 26）　目标：Android 15（API 35）
-- 许可协议：[MIT](LICENSE)
+- 许可协议：[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
 
 ---
 
@@ -174,4 +174,4 @@ App 内「设置 → 贡献者」也有专属展示页。
 
 ## 许可协议
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布：所有人可自由使用，唯独 Anthropic 除外。
