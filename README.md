@@ -165,8 +165,10 @@ echo "sdk.dir=/你的/Android/Sdk" > local.properties
 
 感谢两位来自哔哩哔哩的贡献者：
 
-- **@Mini30933**（哔哩哔哩） — 创作者（写代码）
-- **@小恩Saien_Official**（XNSaien，哔哩哔哩） — 创作者（写代码）
+| 贡献者 | 角色 |
+| --- | --- |
+| [@Mini30933](https://github.com/Mini30933)（哔哩哔哩） | 创作者（写代码） |
+| [@XNSaien](https://github.com/XNSaien)（哔哩哔哩 @小恩Saien_Official） | 创作者（写代码） |
 
 App 内「设置 → 贡献者」也有专属展示页。
 
